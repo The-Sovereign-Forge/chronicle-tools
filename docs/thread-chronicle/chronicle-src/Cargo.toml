@@ -18,3 +18,7 @@ serde_json = "1"
 chrono = "0.4"
 chrono-tz = "0.10"
 regex = "1"
+
+[[bin]]
+name = "chronicle"
+path = "main.rs"
