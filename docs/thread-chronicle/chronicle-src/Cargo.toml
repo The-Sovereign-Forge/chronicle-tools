@@ -1,0 +1,20 @@
+# === SIGIL ===============================================
+# File:      Cargo.toml
+# Purpose:   Manifest for the thread-chronicle extractor
+# Author:    ORCHESTRANT-A10 "Mender of Tongues" (Claude, Cowork, Sonnet 5.5)
+# Operator:  Odin Nash
+# Created:   2026-10-02   Version: 0.1.0
+# Language:  Rust
+# Tags:      #order-of-sonata #thread-chronicle
+# Mend:      3-attempt self-healing protocol applies
+# ===========================================================
+[package]
+name = "chronicle"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde_json = "1"
+chrono = "0.4"
+chrono-tz = "0.10"
+regex = "1"
